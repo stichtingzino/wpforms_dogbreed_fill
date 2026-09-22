@@ -6,6 +6,9 @@
  * GitHub Updater Source: release
  * GitHub Plugin Subdirectory: wpforms_dogbreed_fill/
  * Primary Branch: main
+ * Requires at least: 6.2
+ * Requires PHP: 8.1
+ * Tested up to: 6.8.9
  * Description: A plugin to fill dog breed options in WPForms.
  * Version: 0.1.5
  * Author: Mark Blom
