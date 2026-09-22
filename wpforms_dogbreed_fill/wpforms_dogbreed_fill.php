@@ -3,7 +3,8 @@
  * Plugin Name: WPF Dog Breed Fill
  * Plugin URI:        https://github.com/stichtingzino/wpforms_dogbreed_fill
  * GitHub Plugin URI: https://github.com/stichtingzino/wpforms_dogbreed_fill
- * Release Asset: true
+ * GitHub Updater Source: release
+ * GitHub Plugin Subdirectory: wpforms_dogbreed_fill/
  * Primary Branch: main
  * Description: A plugin to fill dog breed options in WPForms.
  * Version: 0.1.5
