@@ -55,6 +55,8 @@ FCI_NOMENCLATURE_URL_TEMPLATE = "https://fci.be/{lang}/nomenclature/"
 ALIAS_LIST_NL = {
     "Stabyhoun": "Friese Stabij / Stabijhoun",
     "Stabijhoun": "Friese Stabij / Stabijhoun",
+    "Cão De Agua Português": "Portugese waterhond / Cão De Agua Português",
+    "Perro De Agua Español": "Spaanse waterhond / Perro De Agua Español",
 }
 ALIAS_LIST_DE = {}
 ALIAS_LIST_FR = {}
