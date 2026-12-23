@@ -108,11 +108,20 @@ The tool synchronizes clean, structured JSON payloads directly to your active di
    - Navigate to **WPForms > Dog Breeds** inside your WordPress dashboard to manage active lookups and inspect language availability caches.
 
 2. **Automated WPForms Selection Injection:**
-   - To bind the generated breed dataset to a select/dropdown menu, add the token keyword **`breeds`** anywhere inside your WPForms Field Label or Description.
-   - *Example configurations:* "Dog Breeds", "Select a Breed", or "Select your breeds asset".
+   - Add the case-sensitive text `ras` or `breed` to the label of a radio,
+     checkbox, or dropdown field. For example, `dogbreed` or `hondenras`.
+   - The selected FCI groups and plugin language determine the available choices.
+     The same list is used for display and server-side validation, and breed
+     names are stored in the entry. Changing the dataset while a visitor has a
+     form open may require them to reload it.
+   - If no breeds are available, the field retains its configured choices.
 
-3. **Dogbreed lists uploads**
-   -  You can upload your own json file to be used for the forms if this does not exist a file is used selected by language of the browser, otherwise the one uploaded to "uploads/wpf/dogbreeds.json" is used. This file must, however, conform to the above strict json format.
+Existing installations with a `GitHub Plugin Subdirectory` header should remove
+that header before upgrading via Git Updater: release ZIPs already contain the
+plugin directory at their root.
+
+Run the plugin regression checks with `php tests/test-wpforms-choices.php`.
+
 ---
 
 ## Data Verification

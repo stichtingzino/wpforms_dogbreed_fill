@@ -20,7 +20,7 @@ from dotenv import load_dotenv
 load_dotenv(override=True)
 # ... (Keep your existing imports and dotenv logic above exactly the same) ...
 
-__version__ = "0.1.5"
+__version__ = "0.1.6"
 __project__ = "fci-dogbreeds"
 
 

@@ -5,6 +5,10 @@ on:
     branches:
       - main  # Start only on a push or merge to the main branch
 
+concurrency:
+  group: breed-release-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -45,6 +49,7 @@ jobs:
             echo "Release $TAG_NAME does not exist. New release will be created..."
             # Create a new release including the zip file
             gh release create "$TAG_NAME" ${{ env.PLUGIN_SLUG }}.zip \
+              --target "$GITHUB_SHA" \
               --title "Release $TAG_NAME" \
               --notes "Automated production release for version $TAG_NAME."
           fi
